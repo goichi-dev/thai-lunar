@@ -11,7 +11,7 @@ go build ./...
 go run ./example
 ```
 
-The library requires Go 1.26 or later and has no dependencies. Please keep it
+The library requires Go 1.25 or later and has no dependencies. Please keep it
 that way: the whole point is that a calendar conversion should not pull in a
 module graph.
 
